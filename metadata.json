@@ -1,0 +1,5 @@
+{
+  "name": "Matrix Conflict Analyzer",
+  "description": "An interactive web application to upload an Excel file with a conflict matrix and analyze conflicts between selected subjects.",
+  "requestFramePermissions": []
+}
